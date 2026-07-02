@@ -52,11 +52,7 @@ While building this project I learned how to:
 - Use datetime to record when an expense was added
 - Build a menu driven program using while True and break
 
-## Future Plans
-
-- Add a GUI version using Tkinter
-- Move data storage from JSON to a proper database (SQL)
-
 ## Screenshot
 
-(Add your screenshot here after uploading)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9ee65a32-53fa-47ee-857b-55d1b1c6d092" />
+
