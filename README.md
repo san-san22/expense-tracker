@@ -54,5 +54,6 @@ While building this project I learned how to:
 
 ## Screenshot
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9ee65a32-53fa-47ee-857b-55d1b1c6d092" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/98c26941-da0a-4558-b67b-1a729766aeef" />
+
 
